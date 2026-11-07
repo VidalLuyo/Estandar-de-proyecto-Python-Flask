@@ -26,8 +26,13 @@ __pycache__/
 *.sqlite3
 instance/
 
+# Registros y archivos comprimidos
+*.log
+*.zip
+
 # Archivos de editores y del sistema
 .vscode/
 .idea/
+*.iml
 .DS_Store
 Thumbs.db
